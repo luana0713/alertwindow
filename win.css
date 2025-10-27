@@ -1,0 +1,114 @@
+body {
+  background:  #929191af;
+  color: black;
+  /* background:url(i381437.jpeg); */
+  font-family: 'MS Sans Serif', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+      /* janela do coneteudo */
+.window {
+  background: #c0c0c09f;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0 #fff inset, -2px -2px 0 #808080 inset; 
+  width: 230px;
+  height: 150px;
+  position: absolute;
+  padding-bottom: 10px;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+ border-radius: 10px;
+ 
+}
+      /*janela do conteudo*/
+
+/* barra de cima da janela  */
+.barra {
+  background: rgba(20, 20, 31, 0.801);
+  color: white;
+  font-weight: bold;
+  padding: 4px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* barra de cima da janela  */
+
+/* botao do ok */
+button {
+  background: #c0c0c0;
+  border: 2px solid #808080;
+  box-shadow: 2px 2px 0 #fff inset, -2px -2px 0 #000 inset;
+  padding: 3px 12px;
+  margin-top: 10px;
+  margin-left: 130px;
+  cursor:auto;
+  width: 80px;
+  margin-bottom: 5px;
+  
+
+}
+.title2 {
+  background: rgba(20, 20, 31, 0.801);
+  color: white;
+  font-weight: bold;
+  padding: 2px 5px;
+  display: flex;
+   justify-content: space-between; 
+   align-items: center; 
+   position: absolute;
+box-sizing: border-box;
+ width: 230px ;  
+  bottom: 0;              
+  left: 0; 
+
+  
+}
+
+button:active {
+  box-shadow: inset 2px 2px 0 #000, inset -2px -2px 0 #fff;
+}
+
+/* animações */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.9); }
+}
+
+.fade-out {
+  animation: fadeOut 0.4s ease forwards;
+}
+.content {
+  display: flex;
+  flex-direction: column; /* empilha os elementos verticalmente */
+  align-items: center;    /* centraliza horizontalmente */
+  justify-content: center; /* centraliza verticalmente se precisar */
+  /* height: 200px;           */
+  margin-right: 12px;
+
+}
+
+.message {
+  display: flex;          /* coloca imagem e texto lado a lado */
+  align-items: center;    /* alinha verticalmente o texto com a imagem */
+  /* gap: 10px;               */
+  text-align: center;     /* centraliza o texto, caso quebre em linhas */
+  margin-bottom: 20px;   
+}
+
+.icone {
+  width: 50px;          /* tamanho */
+  height: auto;         /* mantém proporção */
+  display: block;       /* força quebra de linha */
+  margin: 0 auto;       /* centraliza horizontalmente */
+  filter: brightness(0); 
+  margin-top: 15px;
+}
